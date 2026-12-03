@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Safe Harbor in Bloom | For My Hope</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="bg" aria-hidden="true"></div>
+
+<audio id="music" loop preload="auto"><source src="song.mp3" type="audio/mpeg"></audio>
+<button id="musicToggle" class="music-toggle" type="button" aria-label="Putar musik" hidden>♪</button>
+
+<!-- 0. LOADING -->
+<section id="opening" class="opening">
+  <div class="opening-box">
+    <p class="eyebrow fade a1">A little place I made for you</p>
+    <h1 class="fade a2">For My Hope.</h1>
+    <p class="opening-sub fade a3">Take your time.</p>
+  </div>
+</section>
+
+<main>
+<!-- 1. ENVELOPE -->
+<section id="envelope" class="section center">
+  <div class="inner">
+    <p class="eyebrow">I made something for you</p>
+    <h2>Hai, Bub.</h2>
+    <p class="intro">Aku bikin sesuatu buat kamu.</p>
+    <div id="envWrap" class="env-wrap">
+      <button id="openEnv" class="env-btn" type="button" aria-label="Buka surat">
+        <div class="env">
+          <div class="env-back"></div>
+          <div class="letter"><span>For My Hope</span></div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="seal">H</div>
+        </div>
+      </button>
+    </div>
+    <p id="envHint" class="hint">Buka pelan-pelan</p>
+  </div>
+</section>
+
+<!-- 2. OCTOBER -->
+<section id="october" class="section center">
+  <div class="inner narrow">
+    <span class="chap rv">01</span>
+    <p class="eyebrow rv">The beginning</p>
+    <h2 class="rv">It started somewhere in <em>August.</em></h2>
+    <p class="line rv">awalnya, kita cuma dua orang yang kebetulan bertemu.</p>
+    <p class="line rv">di masa magang yang mungkin biasa saja...</p>
+    <p class="line big rv">ternyata ada satu pertemuan yang akhirnya menjadi awal dari banyak hal.</p>
+    <p class="line big rv">☕</p>
+
+    <figure class="polaroid solo rv">
+      <div class="ph"><img src="meeting.jpg.jpeg" alt="Awal pertemuan kita" loading="lazy" onerror="this.remove()"></div>
+      <figcaption>hmmmm...</figcaption>
+    </figure>
+    <div class="timeline rv">
+      <div><i></i><span>masa when yh</span></div>
+      <div><i></i><span>3 hari yang lalu</span></div>
+      <div><i></i><span>Kalo ini rasanya baru kemarin</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2b. FIRST DATE -->
+<section id="firstdate" class="section center">
+  <div class="inner narrow">
+    <span class="chap rv">02</span>
+    <p class="eyebrow rv">First date</p>
+    <h2 class="rv">In <em>October.</em></h2>
+    <p class="line big rv">Hari itu adalah hari yang nggak akan pernah aku lupakan.</p>
+
+    <div class="datecard rv">
+      <div><small>Di mana</small><b>Ragunan</b></div>
+      <div><small>Kapan</small><b>23 Oktober</b></div>
+      <div><small>Yang paling aku ingat</small><b>satu hari penuh kamu ceriaa dan bawell</b></div>
+    </div>
+
+    <figure class="polaroid solo rv">
+      <div class="ph"><img src="firstdate.jpeg" alt="First date kita" loading="lazy" onerror="this.remove()"></div>
+      <figcaption>kemaren kita gapunya foto, sedih, cuma ada ini sih - hope</figcaption>
+    </figure>
+
+    <p class="line rv">Dan sejak hari itu, semuanya terasa sedikit berbeda.</p>
+  </div>
+</section>
+
+<!-- 3. DISTANCE -->
+<section id="distance" class="section center cold">
+  <div class="inner narrow">
+    <span class="chap rv">03</span>
+    <p class="eyebrow rv">The distance</p>
+    <h2 class="rv">Then, life got busy.</h2>
+    <div class="icons rv"><span>📅</span><span>💬</span><span>⏳</span><span>💻</span><span>📄</span></div>
+    <p class="line rv">Kita punya kesibukan masing-masing.</p>
+    <p class="line rv">Ada magang.</p>
+    <p class="line rv">Ada skripsi.</p>
+    <p class="line rv">Ada hari-hari ketika kita sama-sama capek.</p>
+    <p class="line big rv">Dan ada jarak yang kadang terasa lebih jauh daripada seharusnya.</p>
+    <div class="ldr rv" aria-hidden="true"><b></b><u></u><b></b></div>
+    <p class="ldr-label rv">LDR</p>
+  </div>
+</section>
+
+<!-- 4. LEARNING YOU -->
+<section id="learning" class="section center">
+  <div class="inner narrow">
+    <span class="chap rv">04</span>
+    <p class="eyebrow rv">What I'm learning</p>
+    <h2 class="rv">Then I started <em>learning you.</em></h2>
+
+    <div class="scene rv">
+      <p class="line">Aku mulai tahu kalau kamu punya hari-hari ketika mood-mu berubah.</p>
+      <p class="line big">Dan ternyata, nggak semua hal harus langsung aku perbaiki.</p>
+    </div>
+    <div class="scene rv">
+      <p class="line">Kadang kamu cuma ingin cerita.</p>
+      <p class="line">Bukan ingin diberi solusi. Bukan ingin dibilang harus bagaimana.</p>
+      <p class="line big">Cuma ingin didengar.</p>
+    </div>
+    <div class="scene rv">
+      <p class="line">Aku mungkin masih sering salah.</p>
+      <p class="line">Kadang masih bingung harus menjawab apa.</p>
+      <p class="line">Tapi aku sedang belajar.</p>
+      <p class="line huge">Belajar mendengarkanmu tanpa buru-buru menghakimi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SAFE HARBOR -->
+<section id="harbor" class="section center harbor">
+  <div class="inner narrow">
+    <div class="glow" aria-hidden="true"></div>
+    <p class="eyebrow rv">A safe place</p>
+    <h2 class="rv">You don't have to be okay here.</h2>
+    <p class="line rv">Kalau suatu hari semuanya terasa berat...</p>
+    <p class="line big rv">kamu nggak harus terlihat kuat di sini.</p>
+    <p class="line rv">Kalau mau cerita, cerita.<br>Kalau mau marah, marah.<br>Kalau mau diam, juga nggak apa-apa.</p>
+    <p class="line rv">Aku mungkin nggak selalu punya jawaban.</p>
+    <p class="line big rv">Tapi aku bisa tinggal dan mendengarkan.</p>
+    <p class="welcome rv">Welcome home, <strong>Bub.</strong></p>
+  </div>
+</section>
+
+<!-- 6. MOOD CHECK -->
+<section id="mood" class="section center">
+  <div class="inner">
+    <p class="eyebrow rv">A little check-in</p>
+    <h2 class="rv">So... how are you today?</h2>
+    <div class="moods rv" id="moods">
+      <button class="mood" type="button" data-mood="tired"><span>😮‍💨</span><b>Capek banget</b></button>
+      <button class="mood" type="button" data-mood="listen"><span>🫂</span><b>Pengen didengerin</b></button>
+      <button class="mood" type="button" data-mood="miss"><span>🌙</span><b>Kangen</b></button>
+      <button class="mood" type="button" data-mood="happy"><span>☀️</span><b>Lagi happy</b></button>
+      <button class="mood dashed" type="button" data-mood="unknown"><span>?</span><b>Aku nggak tahu</b></button>
+    </div>
+    <div id="moodBox" class="mood-box" hidden aria-live="polite">
+      <h3 id="moodTitle"></h3>
+      <p id="moodText"></p>
+      <button id="moodBtn" class="btn" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<!-- 7. GARDEN -->
+<section id="garden" class="section center">
+  <div class="inner">
+    <span class="chap rv">05</span>
+    <p class="eyebrow rv">Our little garden</p>
+    <h2 class="rv">Somewhere between all those days, there were <em>us.</em></h2>
+    <div class="gallery rv">
+      <button class="polaroid" type="button" data-title="Date keberapa yaa" data-text="kita main ini belum selesai loh" data-img="memory-01.jpg"><div class="ph"><img src="memory-01.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span>Eco Park</span></button>
+      <button class="polaroid" type="button" data-title="coming soon..." data-text="" data-img="memory-02.jpeg"><div class="ph"><img src="memory-02.jpeg" alt="" loading="lazy" onerror="this.remove()"></div><span>Coming soon...</span></button>
+      <button class="polaroid" type="button" data-title="Coming soon..." data-text="" data-img="assets/photos/memory-02.jpeg"><div class="ph"><img src="memory-02.jpeg" alt="" loading="lazy" onerror="this.remove()"></div><span>Coming soon...</span></button>
+      <button class="polaroid" type="button" data-title="Coming soon..." data-text="" data-img="memory-02.jpeg"><div class="ph"><img src="memory-02.jpeg" alt="" loading="lazy" onerror="this.remove()"></div><span>Coming soon...</span></button>
+    </div>
+    <p class="hint rv">Ketuk foto untuk membaca ceritanya</p>
+  </div>
+</section>
+
+<!-- 8. LITTLE THINGS -->
+<section id="little" class="section center">
+  <div class="inner narrow">
+    <p class="eyebrow rv">Things I notice about you</p>
+    <h2 class="rv"></h2>
+    <ul class="things">
+      <li class="rv">pencair suasana</li>
+      <li class="rv">moodyan</li>
+      <li class="rv">omnivora</li>
+      <li class="rv">peka & inisiatif</li>
+      <li class="rv">gasuka panas</li>
+      <li class="rv">Mau dimengerti tanpa dijelasin</li>
+      <li class="rv">Suka diperhatikan</li>
+    </ul>
+    <p class="huge gold rv">Aku perhatiin kok.</p>
+  </div>
+</section>
+
+<!-- 9. FLOWER -->
+<section id="flower" class="section center dark">
+  <div class="inner narrow">
+    <p class="eyebrow rv">There is one more thing</p>
+    <h2 class="rv">Kamu tahu kenapa aku pilih bunga ini?</h2>
+    <button id="flowerBtn" class="flower" type="button" aria-label="Sentuh untuk melihat bunga mekar">
+      <div class="stem"></div>
+      <div class="leaf l1"></div><div class="leaf l2"></div>
+      <div class="head">
+        <i class="p" style="--r:0deg"></i><i class="p" style="--r:72deg"></i><i class="p" style="--r:144deg"></i><i class="p" style="--r:216deg"></i><i class="p" style="--r:288deg"></i>
+        <i class="pistil"></i>
+      </div>
+    </button>
+    <p id="flowerHint" class="hint">Sentuh untuk melihat</p>
+    <p id="flowerName" class="flower-name" hidden>Hibiscus rosa-sinensis / Mawar Cina</p>
+
+  </div>
+</section>
+
+<!-- 10. MEANING -->
+<section id="meaning" class="section center" hidden>
+  <div class="inner narrow">
+    <p class="eyebrow rv">The meaning I choose</p>
+    <p class="line rv">Aku sempat mencari tahu arti bunga ini.</p>
+    <p class="line rv">Tapi akhirnya aku sadar...</p>
+    <p class="line big rv">aku nggak perlu memakai arti yang dibuat orang lain.</p>
+    <p class="line rv">Aku mau membuat artinya sendiri.</p>
+    <p class="line rv">Buatku, bunga ini tentang seseorang yang tetap tumbuh meskipun hidup sedang berubah-ubah.</p>
+    <p class="line rv">Tentang seseorang yang mungkin terlihat kuat, padahal sebenarnya juga ingin punya tempat untuk pulang.</p>
+    <p class="line big rv">Dan tentang seseorang yang ingin terus aku temani, bukan hanya ketika semuanya mudah.</p>
+  </div>
+</section>
+
+<!-- 11. BRIDGE -->
+<section id="bridge" class="section center" hidden>
+  <div class="inner narrow">
+    <p class="eyebrow rv">But this story isn't staying on the screen</p>
+    <p class="line rv">Karena ada satu bagian dari cerita ini yang sengaja nggak aku masukkan ke website.</p>
+    <p class="line rv">Aku ingin kamu lihat sendiri</p>
+    <p class="huge gold pulse rv">Didalam pot bunga itu...</p>
+  </div>
+</section>
+
+<!-- 12. FINAL -->
+<section id="final" class="section center final" hidden>
+  <div class="inner narrow">
+    <p class="eyebrow rv">For My Hope.</p>
+    <h2 class="rv">Thank you for letting me learn you.</h2>
+    <p class="huge gold rv">I love you.</p>
+    <p class="date rv"> <span>August→</span> ∞</p>
+  </div>
+</section>
+</main>
+
+<!-- MODALS -->
+<div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card">
+    <button class="x" type="button" data-close aria-label="Tutup">×</button>
+    <div class="modal-img"><img id="mImg" src="" alt=""></div>
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+  </div>
+</div>
+
+<div id="hug" class="hug" aria-hidden="true"><div class="hug-ico">🫂</div><p>Sini dulu.</p><span>Kamu nggak sendirian.</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
